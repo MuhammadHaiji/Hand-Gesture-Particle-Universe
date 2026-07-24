@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Downloaded MediaPipe model (auto-downloads on first run, no need to commit)
+hand_landmarker.task
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
